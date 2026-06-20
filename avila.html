@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Empresa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <form id="formulario">
+            <h2>Registro de Empleados</h2>
+
+            <div class="grupo">
+                <label>Nombre Completo</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div class="grupo">
+                <label>Correo Corporativo</label>
+                <input type="email" id="correo" required>
+            </div>
+
+            <div class="grupo">
+                <label>Cargo</label>
+                <input type="text" id="cargo" required>
+            </div>
+
+            <div class="grupo">
+                <label>Contraseña</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <button type="submit">Registrar</button>
+
+            <p id="mensaje"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
